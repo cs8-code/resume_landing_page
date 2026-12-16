@@ -1,18 +1,13 @@
-import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
-import App from './App.tsx';
-import { LanguageProvider } from './context/LanguageContext';
-import { ErrorBoundary } from './components/ErrorBoundary';
-import { SpeedInsights } from "@vercel/speed-insights/react"
+import { createRoot, hydrateRoot } from 'react-dom/client';
+import { Root } from './Root';
 import './index.css';
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <SpeedInsights></SpeedInsights>
-    <ErrorBoundary>
-      <LanguageProvider>
-        <App />
-      </LanguageProvider>
-    </ErrorBoundary>
-  </StrictMode>
-);
+const container = document.getElementById('root')!;
+
+// In production the HTML is pre-rendered at build time (scripts/prerender.mjs), so hydrate it.
+// In `npm run dev` the root is empty, so render from scratch.
+if (container.hasChildNodes()) {
+  hydrateRoot(container, <Root />);
+} else {
+  createRoot(container).render(<Root />);
+}

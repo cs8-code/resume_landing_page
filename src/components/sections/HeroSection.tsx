@@ -103,6 +103,8 @@ export function HeroSection() {
               onMouseLeave={() => setIsHovered(false)}
               aria-label={`codecs8`}
             >
+              {/* Real text for search engines; the typed letters below start empty until JS runs */}
+              <span className="sr-only">codecs8</span>
               {displayedText.split("").map((char, i) => {
                 // highlight "cs8" after typing is complete OR on hover
                 const isCs8 = (typingComplete || isHovered) && i >= 4 && i <= 6;

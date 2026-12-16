@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, ReactNode } from 'react';
+import { createContext, useContext, useEffect, useState, ReactNode } from 'react';
 
 type Language = 'de' | 'en';
 
@@ -10,25 +10,25 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguage] = useState<Language>(() => {
-    // Respect an explicit user choice if they already set a language.
-    // If they never set a language in this browser, default to German ('de').
+  // Always start in German: the page is pre-rendered in German at build time, and the first
+  // browser render must match that HTML for hydration to work.
+  const [language, setLanguage] = useState<Language>('de');
+
+  // After hydration, switch to the language the user explicitly picked earlier, if any.
+  useEffect(() => {
     try {
       const savedLanguage = localStorage.getItem('language');
       const userSetFlag = localStorage.getItem('languageSetByUser') === 'true';
 
-      if (userSetFlag) {
-        return (savedLanguage === 'de' || savedLanguage === 'en') ? (savedLanguage as Language) : 'de';
+      if (userSetFlag && (savedLanguage === 'de' || savedLanguage === 'en')) {
+        document.getElementById('html-root')?.setAttribute('lang', savedLanguage);
+        setLanguage(savedLanguage);
       }
-
-      // No explicit user preference found — default to German.
-      return 'de';
     } catch (error) {
-      // localStorage might not be available (SSR, disabled in browser, etc.)
+      // localStorage might not be available (disabled in browser, etc.)
       console.warn('localStorage not available, using default language:', error);
-      return 'de';
     }
-  });
+  }, []);
 
   const setLanguageWithLog = (lang: Language) => {
     try {

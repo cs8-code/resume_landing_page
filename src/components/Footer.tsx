@@ -27,6 +27,10 @@ export function Footer() {
         <div className="text-gray-400 space-y-2 font-mono text-xs">
           <p>{footerContent.builtWith}</p>
           <p>{footerContent.copyright}</p>
+          <p className="flex justify-center gap-4">
+            <a href="/impressum/" className="hover:text-blue-400 transition-colors">{footerContent.imprint}</a>
+            <a href="/datenschutz/" className="hover:text-blue-400 transition-colors">{footerContent.privacy}</a>
+          </p>
         </div>
       </div>
     </footer>

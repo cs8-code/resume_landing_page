@@ -169,5 +169,7 @@ export const CONTACT_CONTENT: ContactContent = {
 
 export const FOOTER_CONTENT: FooterContent = {
   copyright: "© 2025 codecs8. Alle Rechte vorbehalten.",
-  builtWith: "Erstellt mit React & Tailwind CSS"
+  builtWith: "Erstellt mit React & Tailwind CSS",
+  imprint: "Impressum",
+  privacy: "Datenschutz"
 };

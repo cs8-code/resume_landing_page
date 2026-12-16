@@ -65,4 +65,6 @@ export interface ContactContent {
 export interface FooterContent {
   copyright: string;
   builtWith: string;
+  imprint: string;
+  privacy: string;
 }
