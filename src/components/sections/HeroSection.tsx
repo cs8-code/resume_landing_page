@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { useEffect, useState, useRef, useCallback } from "react";
 import { useLocalizedData } from '../../hooks/useLocalizedData';
-import { ServiceCard } from '../ServiceCard';
 
 const TYPING_SPEED = 200;
 const CURSOR_BLINK_SPEED = 500;
@@ -39,7 +38,7 @@ const getTechIcon = (techName: string): JSX.Element => {
 };
 
 export function HeroSection() {
-  const { heroContent, services, servicesContent, technologies } = useLocalizedData();
+  const { heroContent, technologies } = useLocalizedData();
   const nameHover = "codecs8";
 
   const [displayedText, setDisplayedText] = useState("");
@@ -189,24 +188,6 @@ export function HeroSection() {
             </div>
           </div>
         </div>
-
-
-        {/* Services Section */}
-        <div className="animate-fade-in mb-24">
-          <div className="mb-8">
-            <h2 className="text-3xl font-bold mb-2">
-              <span className="text-gray-100">{servicesContent.title}</span>
-            </h2>
-          </div>
-
-
-          <div className="space-y-4">
-            {services.map((service) => (
-              <ServiceCard key={service.title} service={service} />
-            ))}
-          </div>
-        </div>
-
       </div>
     </section>
     

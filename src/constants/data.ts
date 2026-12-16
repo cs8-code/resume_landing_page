@@ -1,4 +1,4 @@
-import type { NavItem, Project, Technology, Service, HeroContent, ServicesContent, ProjectsContent, ContactContent, FooterContent } from '../types';
+import type { NavItem, Project, Technology, HeroContent, ProjectsContent, ContactContent, FooterContent } from '../types';
 import { TECHNOLOGIES_SHARED } from './shared';
 
 export const NAV_ITEMS: NavItem[] = [
@@ -82,76 +82,16 @@ export const PROJECTS: Project[] = [
 // Re-export SOCIAL_LINKS from shared
 export { SOCIAL_LINKS } from './shared';
 
-export const SERVICES: Service[] = [
-   {
-    title: 'Software as a Service (SaaS)',
-    description: 'Custom software solutions delivered as a service, designed to streamline your business processes and boost efficiency. Scalable, secure, and accessible from anywhere.',
-    features: [
-      'Custom Feature Development',
-      'Scalable Architecture',
-      'User Authentication',
-      'Subscription Management',
-      'Secure Data Handling',
-      'Ongoing Maintenance'
-    ],
-    icon: 'cloud'
-  },
-  {
-    title: 'Landing Pages & Business Websites',
-    description: 'Professional websites and high-converting landing pages for your business. From simple landing pages to complete business websites, optimized for performance and conversions.',
-    features: [
-      'Responsive Design',
-      'SEO Optimization',
-      'Form Integration',
-      'Performance Optimized',
-      'Analytics Tracking',
-      'Content Management'
-    ],
-    icon: 'layout'
-  },
-  {
-    title: 'Custom Dashboards & Admin Panels',
-    description: 'Powerful dashboards and admin panels tailored to your business needs. Visualize data, manage users, and control your platform with intuitive interfaces.',
-    features: [
-      'Real-time Data Visualization',
-      'User Management',
-      'Analytics & Reporting',
-      'Role-based Access Control',
-      'Custom Metrics & KPIs',
-      'Interactive Charts & Graphs'
-    ],
-    icon: 'barChart'
-  },
-  {
-    title: 'E-Commerce solutions',
-    description: 'Complete e-commerce solutions with secure payment processing, inventory management, and seamless shopping experiences.',
-    features: [
-      'Payment Integration',
-      'Product Management',
-      'Shopping Cart',
-      'Order Tracking',
-      'Secure Checkout',
-      'Inventory System'
-    ],
-    icon: 'shoppingCart'
-  },
-
-];
-
 // Re-export shared constants
 export { CONTACT_EMAIL, SITE_TITLE, AUTHOR_NAME } from './shared';
 
 export const HERO_CONTENT: HeroContent = {
   greeting: "Hi, my name is Cengiz",
-  tagline: "I build digital solutions for your business.",
+  tagline: "I build modern web and desktop applications.",
   description: "Transforming ideas into smart, functional web or desktop applications. I combine technical expertise with creative problem-solving to deliver exceptional digital products.",
   aitagline: "Building Smarter with AI",
-  aidescription: "I use and integrate modern AI tools, frameworks and APIs to accelerate development, optimize and set up automated workflows, ensuring your projects are delivered faster, with higher quality and tailored precisely to your needs.",
+  aidescription: "I use and integrate modern AI tools, frameworks and APIs to accelerate development, optimize and set up automated workflows, so that projects get built faster and with higher quality.",
   aicaption: "Smarter code, better results"
-};
-
-export const SERVICES_CONTENT: ServicesContent = {
-  title: "What I offer",
 };
 
 export const PROJECTS_CONTENT: ProjectsContent = {
@@ -162,14 +102,12 @@ export const PROJECTS_CONTENT: ProjectsContent = {
 export const CONTACT_CONTENT: ContactContent = {
   title: "What's Next?",
   subtitle: "Get In Touch",
-  description: "Do you have a question or a specific project in mind? I am open to new ideas and look forward to hearing from you!",
+  description: "Do you have a question or would you like to connect? I look forward to hearing from you!",
   email: "cs8.code@gmail.com",
   emailLabel: "Say Hello"
 };
 
 export const FOOTER_CONTENT: FooterContent = {
   copyright: "© 2025 codecs8. All rights reserved.",
-  builtWith: "Built with React & Tailwind CSS",
-  imprint: "Legal Notice",
-  privacy: "Privacy Policy"
+  builtWith: "Built with React & Tailwind CSS"
 };

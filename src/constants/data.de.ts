@@ -1,4 +1,4 @@
-import type { NavItem, Project, Technology, Service, HeroContent, ServicesContent, ProjectsContent, ContactContent, FooterContent } from '../types';
+import type { NavItem, Project, Technology, HeroContent, ProjectsContent, ContactContent, FooterContent } from '../types';
 import { TECHNOLOGIES_SHARED } from './shared';
 
 export const NAV_ITEMS: NavItem[] = [
@@ -82,76 +82,17 @@ export const PROJECTS: Project[] = [
 // Re-export SOCIAL_LINKS from shared
 export { SOCIAL_LINKS } from './shared';
 
-export const SERVICES: Service[] = [
-  {
-    title: 'Software as a Service (SaaS)',
-    description: 'Maßgeschneiderte Softwarelösungen als Service, die Ihre Geschäftsprozesse optimieren und die Effizienz steigern. Skalierbar, sicher und von überall zugänglich.',
-    features: [
-      'Entwicklung individueller Funktionen',
-      'Skalierbare Architektur',
-      'Benutzerauthentifizierung',
-      'Abonnementverwaltung',
-      'Sichere Datenverarbeitung',
-      'Laufende Wartung'
-    ],
-    icon: 'cloud'
-  },
-  {
-    title: 'Landing Pages & Unternehmenswebseiten',
-    description: 'Professionelle Webseiten und konversionsstarke Landing Pages für Ihr Unternehmen. Von einfachen Landing Pages bis zu vollständigen Unternehmenswebseiten, optimiert für Performance und Conversions.',
-    features: [
-      'Responsive Design',
-      'SEO-Optimierung',
-      'Formular-Integration',
-      'Performance-Optimierung',
-      'Analytics-Tracking',
-      'Content Management'
-    ],
-    icon: 'layout'
-  },
-  {
-    title: 'Individuelle Dashboards & Admin-Panels',
-    description: 'Leistungsstarke Dashboards und Admin-Panels, maßgeschneidert für Ihre Geschäftsanforderungen. Visualisieren Sie Daten, verwalten Sie Benutzer und steuern Sie Ihre Plattform mit intuitiven Oberflächen.',
-    features: [
-      'Echtzeit-Datenvisualisierung',
-      'Benutzerverwaltung',
-      'Analytics & Reporting',
-      'Rollenbasierte Zugriffskontrolle',
-      'Individuelle Metriken & KPIs',
-      'Interaktive Diagramme & Grafiken'
-    ],
-    icon: 'barChart'
-  },
-  {
-    title: 'E-Commerce-Lösungen',
-    description: 'Komplette E-Commerce-Lösungen mit sicherer Zahlungsabwicklung, Bestandsverwaltung und nahtlosem Einkaufserlebnis.',
-    features: [
-      'Zahlungsintegration',
-      'Produktverwaltung',
-      'Warenkorb',
-      'Bestellverfolgung',
-      'Sicherer Checkout',
-      'Lagerverwaltung'
-    ],
-    icon: 'shoppingCart'
-  }
-];
-
 // Re-export shared constants
 export { CONTACT_EMAIL, SITE_TITLE, AUTHOR_NAME } from './shared';
 
 export const HERO_CONTENT: HeroContent = {
   greeting: "Hallo, ich bin Cengiz",
-  tagline: "Ich entwickle digitale Lösungen für Ihr Unternehmen.",
+  tagline: "Ich entwickle moderne Web- und Desktop-Anwendungen.",
   description: "Von der Idee bis zur smarten, funktionalen Web- oder Desktop-Anwendung. \n" +
-                "Ich kombiniere technische Expertise mit kreativem Design um maßgescheiderte digitale Produkte zu kreieren.",
+                "Ich kombiniere technische Expertise mit kreativem Design um maßgeschneiderte digitale Produkte zu kreieren.",
   aitagline: "Intelligenter Einsatz von KI",
-  aidescription: "Ich nutze und integriere moderne KI-Tools, Frameworks und APIs, um die Entwicklung zu beschleunigen, Arbeitsabläufe zu optimieren und zu automatisieren, damit Ihre Projekte schneller, in höherer Qualität und genau auf Ihre Bedürfnisse zugeschnitten geliefert werden.",
+  aidescription: "Ich nutze und integriere moderne KI-Tools, Frameworks und APIs, um die Entwicklung zu beschleunigen, Arbeitsabläufe zu optimieren und zu automatisieren, damit Projekte schneller und in höherer Qualität entstehen.",
   aicaption: "Smarter Code, bessere Ergebnisse"
-};
-
-export const SERVICES_CONTENT: ServicesContent = {
-  title: "Was ich anbiete",
 };
 
 export const PROJECTS_CONTENT: ProjectsContent = {
@@ -162,14 +103,12 @@ export const PROJECTS_CONTENT: ProjectsContent = {
 export const CONTACT_CONTENT: ContactContent = {
   title: "Wie geht's weiter?",
   subtitle: "Kontakt",
-  description: "Haben Sie eine Frage oder ein konkretes Projekt vor Augen? Ich bin offen für neue Ideen und freue mich darauf, von Ihnen zu hören!",
+  description: "Haben Sie eine Frage oder möchten Sie sich austauschen? Ich freue mich darauf, von Ihnen zu hören!",
   email: "cs8.code@gmail.com",
   emailLabel: "Sag Hallo!"
 };
 
 export const FOOTER_CONTENT: FooterContent = {
   copyright: "© 2025 codecs8. Alle Rechte vorbehalten.",
-  builtWith: "Erstellt mit React & Tailwind CSS",
-  imprint: "Impressum",
-  privacy: "Datenschutz"
+  builtWith: "Erstellt mit React & Tailwind CSS"
 };

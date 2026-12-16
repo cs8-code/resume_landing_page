@@ -29,13 +29,6 @@ export interface SocialLink {
   label: string;
 }
 
-export interface Service {
-  title: string;
-  description: string;
-  features: string[];
-  icon: 'globe' | 'layout' | 'shoppingCart' | 'cloud' | 'barChart';
-}
-
 export interface HeroContent {
   greeting: string;
   tagline: string;
@@ -43,10 +36,6 @@ export interface HeroContent {
   aitagline: string;
   aidescription: string;
   aicaption: string;
-}
-
-export interface ServicesContent {
-  title: string;
 }
 
 export interface ProjectsContent {
@@ -65,6 +54,4 @@ export interface ContactContent {
 export interface FooterContent {
   copyright: string;
   builtWith: string;
-  imprint: string;
-  privacy: string;
 }
