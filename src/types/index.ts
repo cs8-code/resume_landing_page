@@ -44,9 +44,9 @@ export interface ProjectsContent {
 }
 
 export interface ContactContent {
-  title: string;
+  title?: string;
   subtitle: string;
-  description: string;
+  description?: string;
   email: string;
   emailLabel: string;
 }

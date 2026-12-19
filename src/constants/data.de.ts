@@ -96,14 +96,12 @@ export const HERO_CONTENT: HeroContent = {
 };
 
 export const PROJECTS_CONTENT: ProjectsContent = {
-  title: "Aktuelle Projekte",
+  title: "Projekte",
   subtitle: ""
 };
 
 export const CONTACT_CONTENT: ContactContent = {
-  title: "Wie geht's weiter?",
   subtitle: "Kontakt",
-  description: "Haben Sie eine Frage oder möchten Sie sich austauschen? Ich freue mich darauf, von Ihnen zu hören!",
   email: "cs8.code@gmail.com",
   emailLabel: "Sag Hallo!"
 };

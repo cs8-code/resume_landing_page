@@ -100,9 +100,7 @@ export const PROJECTS_CONTENT: ProjectsContent = {
 };
 
 export const CONTACT_CONTENT: ContactContent = {
-  title: "What's Next?",
   subtitle: "Get In Touch",
-  description: "Do you have a question or would you like to connect? I look forward to hearing from you!",
   email: "cs8.code@gmail.com",
   emailLabel: "Say Hello"
 };
