@@ -11,6 +11,18 @@ export const TECHNOLOGIES: Technology[] = [...TECHNOLOGIES_SHARED];
 
 export const PROJECTS: Project[] = [
   {
+    id: 'battlechess',
+    title: 'Phosphene - 3D-Battle-Chess',
+    status: 'Abgeschlossen',
+    description: 'Ein 3D-Schachspiel, in dem zwei Fraktionen aus lebendigem Licht auf einem schwebenden Brett gegeneinander kämpfen. Jede der zwölf Kreaturen bewegt sich und schlägt auf ihre eigene Art. Gespielt wird gegen den Computer in drei Schwierigkeitsstufen oder zu zweit am selben Bildschirm, direkt im Browser mit Maus, Touch oder Tastatur.',
+    technologies: ['Godot 4', 'GDScript'],
+    external: 'https://battlechess-game.vercel.app/',
+    icon: 'code',
+    image: '/project_images/battlechess.png',
+    featured: true,
+    imagePosition: 'right',
+  },
+  {
     id: 'hektor',
     title: 'Hektor - Vermittlungsgentur',
     status: 'In Entwicklung',
