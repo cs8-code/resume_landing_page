@@ -13,7 +13,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'battlechess',
     title: 'Phosphene - 3D Battle Chess',
-    status: 'Deployed',
+    status: 'In Development',
     description: 'A 3D chess game in which two factions of living light fight on a floating board. Each of the twelve creatures has its own way of moving and capturing. Play against the computer on three difficulty levels or against a friend on the same screen, right in the browser with mouse, touch or keyboard.',
     technologies: ['Godot 4', 'GDScript'],
     external: 'https://battlechess-game.vercel.app/',
@@ -98,7 +98,7 @@ export { SOCIAL_LINKS } from './shared';
 export { CONTACT_EMAIL, SITE_TITLE, AUTHOR_NAME } from './shared';
 
 export const HERO_CONTENT: HeroContent = {
-  greeting: "Hi, my name is Cengiz",
+  greeting: "Hi, I am a freelance",
   tagline: "I build modern web and desktop applications.",
   description: "Transforming ideas into smart, functional web or desktop applications. I combine technical expertise with creative problem-solving to deliver exceptional digital products.",
   aitagline: "Building Smarter with AI",

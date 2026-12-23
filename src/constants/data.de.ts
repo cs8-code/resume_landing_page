@@ -13,7 +13,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'battlechess',
     title: 'Phosphene - 3D-Battle-Chess',
-    status: 'Abgeschlossen',
+    status: 'In Entwicklung',
     description: 'Ein 3D-Schachspiel, in dem zwei Fraktionen aus lebendigem Licht auf einem schwebenden Brett gegeneinander kämpfen. Jede der zwölf Kreaturen bewegt sich und schlägt auf ihre eigene Art. Gespielt wird gegen den Computer in drei Schwierigkeitsstufen oder zu zweit am selben Bildschirm, direkt im Browser mit Maus, Touch oder Tastatur.',
     technologies: ['Godot 4', 'GDScript'],
     external: 'https://battlechess-game.vercel.app/',
@@ -98,7 +98,7 @@ export { SOCIAL_LINKS } from './shared';
 export { CONTACT_EMAIL, SITE_TITLE, AUTHOR_NAME } from './shared';
 
 export const HERO_CONTENT: HeroContent = {
-  greeting: "Hallo, ich bin Cengiz",
+  greeting: "Hi, ich bin freiberuflicher",
   tagline: "Ich entwickle moderne Web- und Desktop-Anwendungen.",
   description: "Von der Idee bis zur smarten, funktionalen Web- oder Desktop-Anwendung. \n" +
                 "Ich kombiniere technische Expertise mit kreativem Design um maßgeschneiderte digitale Produkte zu kreieren.",
